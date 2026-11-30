@@ -19,14 +19,14 @@
 
 ---
 
-Android companion app for [VictorRecovery](https://github.com/Victorious93/VictorRecovery): install/update the recovery, schedule backups, build flash lists, and browse backups. Package id: `com.victorious.recovery`.
+Android companion app for [VictorRecovery](https://github.com/Victorious93/VictorRecovery). Package id: `com.victorious.recovery`. The first implemented operation is **read-only inspection** of a locally selected Android boot/recovery image, including its boot header, streamed SHA-256 and manual comparison with a separately supplied checksum. Recovery installation, backup scheduling, flash lists and backup browsing are **planned, not implemented**.
 
-> **Status: experimental skeleton.** It only shows a themed start screen. No recovery features exist yet and nothing has been tested on a device.
+> **Status: experimental APK.** The read-only image inspector is implemented in source and awaits Android CI / real-device validation. There are no partition writes, root requests or flashing controls. The companion has **not** been tested on a phone.
 >
 > ⚠️ **Flashing can brick your phone.** It needs an unlocked bootloader (unlocking **erases all data** and may void the warranty). Back up first. Use at your own risk, no warranty.
 
 ## Build
-`./gradlew assembleDebug` (JDK 17, Android SDK 34). The APK is `app/build/outputs/apk/debug/`.
+`./gradlew testDebugUnitTest assembleDebug` (JDK 17, Android SDK 34). The APK is in `app/build/outputs/apk/debug/`. The CI gate runs the Kotlin image validation tests and builds a debug APK.
 
 ## Signing (debug)
 CI signs the debug APK with this project's **own fixed debug keystore**. The keystore is never in the repo. It is stored as the Actions secrets `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS` and `KEY_PASSWORD`, and decoded at build time. Local builds without those variables use the default Android debug key. A debug key is not a release key: release signing will use a separate key.

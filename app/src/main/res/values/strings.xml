@@ -1,5 +1,16 @@
 <resources>
     <string name="app_name">VictorRecovery</string>
-    <string name="tagline">Companion app (experimental skeleton)</string>
-    <string name="warning">Untested. Nothing here has been tested on a device. Flashing can brick your phone and needs an unlocked bootloader, which erases all data.</string>
+    <string name="tagline">Read-only recovery image inspector</string>
+    <string name="warning">Experimental. An Android boot header and matching checksum do NOT prove device compatibility, safe flashing, encryption support or boot success. This app never writes partitions.</string>
+    <string name="select_image">Select recovery image</string>
+    <string name="status_initial">Choose an image to inspect. No root or storage permission is needed.</string>
+    <string name="inspecting">Inspecting image on this phone…</string>
+    <string name="inspection_ok">STRUCTURAL CHECK PASSED (NOT VERIFIED FOR FLASHING)\nSize: %1$d bytes\nBoot header: v%2$d\nPage: %3$d bytes\nKernel: %4$d bytes\nRamdisk: %5$d bytes\nSHA-256:\n%6$s</string>
+    <string name="inspection_failed">Cannot validate image: %1$s</string>
+    <string name="expected_sha256">Expected SHA-256 from trusted source (64 hex digits)</string>
+    <string name="compare_checksum">Compare checksum</string>
+    <string name="no_inspection">Inspect an image first.</string>
+    <string name="invalid_checksum">Enter exactly 64 hexadecimal characters.</string>
+    <string name="checksum_match">Checksum matches the supplied value; this is not a release signature.</string>
+    <string name="checksum_mismatch">CHECKSUM MISMATCH — do not use this image.</string>
 </resources>
