@@ -70,6 +70,9 @@ class MainActivity : AppCompatActivity() {
                             it.pageSizeBytes,
                             it.kernelSizeBytes,
                             it.ramdiskSizeBytes,
+                            it.recoveryDtboSizeBytes,
+                            it.deviceTreeSizeBytes,
+                            it.minimumDeclaredSizeBytes,
                             it.sha256,
                         )
                     },
