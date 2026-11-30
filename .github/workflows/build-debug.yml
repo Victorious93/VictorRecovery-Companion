@@ -37,8 +37,8 @@ jobs:
             echo "No keystore secret: using the default Android debug key."
           fi
 
-      - name: Build debug APK
-        run: ./gradlew --no-daemon assembleDebug
+      - name: Test and build debug APK
+        run: ./gradlew --no-daemon testDebugUnitTest assembleDebug
 
       - name: Show APK signer fingerprint
         run: |
