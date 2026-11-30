@@ -5,7 +5,7 @@
     <string name="select_image">Select recovery image</string>
     <string name="status_initial">Choose an image to inspect. No root or storage permission is needed.</string>
     <string name="inspecting">Inspecting image on this phone…</string>
-    <string name="inspection_ok">STRUCTURAL CHECK PASSED (NOT VERIFIED FOR FLASHING)\nSize: %1$d bytes\nBoot header: v%2$d\nPage: %3$d bytes\nKernel: %4$d bytes\nRamdisk: %5$d bytes\nSHA-256:\n%6$s</string>
+    <string name="inspection_ok">STRUCTURAL CHECK PASSED (NOT VERIFIED FOR FLASHING)\nSize: %1$d bytes\nBoot header: v%2$d\nPage: %3$d bytes\nKernel: %4$d bytes\nRamdisk: %5$d bytes\nRecovery DTBO: %6$d bytes\nDevice tree: %7$d bytes\nMinimum declared size: %8$d bytes\nSHA-256:\n%9$s</string>
     <string name="inspection_failed">Cannot validate image: %1$s</string>
     <string name="expected_sha256">Expected SHA-256 from trusted source (64 hex digits)</string>
     <string name="compare_checksum">Compare checksum</string>
