@@ -2,6 +2,7 @@ package com.victorious.recovery
 
 import android.app.Activity
 import android.content.Intent
+import android.os.Build
 import android.os.Bundle
 import android.widget.Button
 import android.widget.EditText
@@ -19,6 +20,27 @@ class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
+        val deviceReport = DevicePreflight.report(
+            DeviceObservation(
+                manufacturer = Build.MANUFACTURER,
+                model = Build.MODEL,
+                codename = Build.DEVICE,
+                androidRelease = Build.VERSION.RELEASE,
+                apiLevel = Build.VERSION.SDK_INT,
+                securityPatch = Build.VERSION.SECURITY_PATCH,
+                buildFingerprint = Build.FINGERPRINT,
+            ),
+        )
+        findViewById<TextView>(R.id.device_preflight).text = deviceReport
+        findViewById<Button>(R.id.share_preflight).setOnClickListener {
+            // Only the owner can trigger this system sharesheet. No automatic upload,
+            // SMS, analytics, cloud endpoint or privileged Android APIs.
+            val share = Intent(Intent.ACTION_SEND).apply {
+                type = "text/plain"
+                putExtra(Intent.EXTRA_TEXT, deviceReport)
+            }
+            startActivity(Intent.createChooser(share, getString(R.string.share_preflight)))
+        }
         findViewById<Button>(R.id.select_image).setOnClickListener {
             if (inspecting) return@setOnClickListener
             val intent = Intent(Intent.ACTION_OPEN_DOCUMENT).apply {
