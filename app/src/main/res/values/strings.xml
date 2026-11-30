@@ -2,6 +2,9 @@
     <string name="app_name">VictorRecovery</string>
     <string name="tagline">Read-only recovery image inspector</string>
     <string name="warning">Experimental. An Android boot header and matching checksum do NOT prove device compatibility, safe flashing, encryption support or boot success. This app never writes partitions.</string>
+    <string name="preflight_title">Device readiness (read-only)</string>
+    <string name="preflight_loading">Reading unprivileged Android device information…</string>
+    <string name="share_preflight">Share preflight report (manual)</string>
     <string name="select_image">Select recovery image</string>
     <string name="status_initial">Choose an image to inspect. No root or storage permission is needed.</string>
     <string name="inspecting">Inspecting image on this phone…</string>
