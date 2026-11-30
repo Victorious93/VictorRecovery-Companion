@@ -19,7 +19,7 @@
 
 ---
 
-Android companion app for [VictorRecovery](https://github.com/Victorious93/VictorRecovery). Package id: `com.victorious.recovery`. The first implemented operation is **read-only inspection** of a locally selected Android boot/recovery image, including its boot header, streamed SHA-256 and manual comparison with a separately supplied checksum. Recovery installation, backup scheduling, flash lists and backup browsing are **planned, not implemented**.
+Android companion app for [VictorRecovery](https://github.com/Victorious93/VictorRecovery). Package id: `com.victorious.recovery`. Implemented operations include **read-only inspection** of a locally selected Android boot/recovery image (legacy boot-header sections, DTBO/DTB, streamed SHA-256 and optional external-checksum comparison) and a **read-only device preflight** showing the phone's Android-reported model/codename/firmware details. An owner may share the report using the system sharesheet; it is never uploaded automatically. The preflight deliberately does not inspect protected partitions or approve flashing. Recovery installation, backup scheduling, flash lists and backup browsing are **planned, not implemented**.
 
 > **Status: experimental APK.** The read-only image inspector is implemented in source and awaits Android CI / real-device validation. There are no partition writes, root requests or flashing controls. The companion has **not** been tested on a phone.
 >
