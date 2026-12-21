@@ -38,7 +38,7 @@ Dark neon: background `#0B0F1A`, cyan `#00E5FF`, magenta `#FF2BD6`.
 
 ## Victorious fleet
 
-VictorRecovery Companion is part of the [Victorious Framework](https://victorious-framework.pages.dev), a family of Android and PC tools by Don Victor. **Every app works standalone; fleet integrations are optional** and never required.
+VictorRecovery Companion is part of the [Victorious Framework](https://victorious-framework.pages.dev), a family of Android and PC tools by Victorious. **Every app works standalone; fleet integrations are optional** and never required.
 
 Related: [VictorRecovery](https://github.com/Victorious93/VictorRecovery) (custom recovery), [VictorLaunch](https://github.com/Victorious93/victorlaunch) (fleet launcher and theme provider), [droidcommand-AI](https://github.com/Victorious93/droidcommand-AI) (fleet controller). The full roster lives in [victorious-fleet](https://github.com/Victorious93/victorious-fleet), and live status is in [fleet-manifest](https://github.com/Victorious93/fleet-manifest).
 
